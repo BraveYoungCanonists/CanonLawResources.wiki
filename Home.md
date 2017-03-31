@@ -1,0 +1,1 @@
+Welcome to the CanonLawResources wiki!  A side-project that compliments the main [In iure sections](https://github.com/BraveYoungCanonists/In-iure-sections/wiki) wiki.
