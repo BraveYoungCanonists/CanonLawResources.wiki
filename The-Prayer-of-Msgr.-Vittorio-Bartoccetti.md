@@ -1,0 +1,13 @@
+O God, who marvelously created the family at the very beginning of the world and willed the conjugal covenant to be elevated to the dignity of a sacrament through Your Son, who commanded that “what God has joined man may not separate” (Matt. 19:6); mercifully regard my lowliness, to whom the Church has entrusted the most lofty responsibility of declaring whether some marriages, while appearing valid, were however null and void from the beginning due to a defect or impediment.
+
+Fill my mind, O Lord, with the light of the Holy Spirit so that, after diligently and carefully collecting and examining the proofs and applying canon law to the factual circumstances with thorough deliberation, I may be able to uncover and clearly observe the objective truth of things, at least as far as humanly possible.
+
+O Lord, permit me not to be led astray by false testimony or fallacious arguments, nor to reject wrongly the legitimate requests of the faithful because of weariness in the deep investigation of the truth. Assist me lest, being deceived by a vain hope of helping the souls of the spouses, I place my own soul in jeopardy, distorting the sacred dignity of so great a sacrament by declaring a marriage null despite the fact that there remain even one prudent doubt about its validity.
+
+O God, who know the hearts of men, although I aim to have only You before my eyes and to foster in my mind an upright intention, nevertheless, deign to liberate me from any disordered inclination or aversion that may be concealed in the hidden places of my spirit, lest I even unknowingly turn aside from the path of truth and justice.
+
+Be present to me and my labors, O sweetest Virgin Mary. Grant, by your maternal protection, that I may not suffer punishment for my decisions from the Supreme Judge; rather, may I obtain the reward of the good and faithful servant. Amen.
+
+Mother of Good Counsel, Seat of Wisdom, pray for me.
+
+(Original Latin written by the Rev. Msgr. Vittorio Bartoccetti and printed, among other places, in his De causis matrimonialibus (Titulus XX). Extractus exvolumine III Commentarii in iudicia ecclesiastica iuxta Codicem iuris canonici (Rome: Typis publicæ officinæ polygraphicæ, 1951) 344; English translation in William L. Daniel, “The Notion of Moral Certitude with Particular Application to the Acts Mentioned in c. 1682, §2 (CCEO, c. 1368, §2),” CLSA Proceedings 72 (2010) 142-174, at 173-174.) 
