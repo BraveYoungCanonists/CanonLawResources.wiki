@@ -4,6 +4,6 @@
 
 3: [c. 3](https://canonlaw.ninja/?v=1917&nums=3); Benedictus PP. XC, All., 21 nov. 1921 ([AAS 13 [1921]](https://www.vatican.va/archive/aas/documents/AAS-13-1921-ocr.pdf) 521-524): CI Resp. ad c. 404, 26 nov. 1922 ([AAS 15 [1923]](https://www.vatican.va/archive/aas/documents/AAS-13-1921-ocr.pdf) 128); CD 20; ES I, 18 §2.
 
-1101 §1: [c. 1086](https://canonlaw.ninja/?v=1917&nums=1086)§1
+1101 §1: [c. 1086](https://canonlaw.ninja/?v=1917&nums=1086) §1
 
 1101 §2: c. 1086 §2; SRR Decisio coram Anné, 8 nov. 1963 (SRRD 55 [1963] 764); SRR Decisio coram Lefebvre, 19 feb. 1965 (SRRD 57 [1965] 176)
