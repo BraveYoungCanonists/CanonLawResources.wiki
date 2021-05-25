@@ -2,7 +2,7 @@
 
 2: [c. 2](https://canonlaw.ninja/?v=1917&nums=2); SRC Resp., 8 mar. 1919 ([AAS 11 [1919]](https://www.vatican.va/archive/aas/documents/AAS-11-1919-ocr.pdf) 145); SCConc Resol., 14 feb. 1920 ([AAS 12 [1920]](https://www.vatican.va/archive/aas/documents/AAS-12-1920-ocr.pdf) 117–119); SCConc Resol., 10 jun. 1920 ([AAS 15 [1923]](https://www.vatican.va/archive/aas/documents/AAS-15-1923-ocr.pdf) 224–227)
 
-3: [c. 3](https://canonlaw.ninja/?v=1917&nums=3); Benedictus PP. XC, All., 21 nov. 1921 (AAS 13 [1921] 521-524): CI Resp. ad c. 404, 26 nov. 1922 (AAs 15 [1923] 128); CD 20; ES I, 18 §2.
+3: [c. 3](https://canonlaw.ninja/?v=1917&nums=3); Benedictus PP. XC, All., 21 nov. 1921 ([AAS 13 [1921]](https://www.vatican.va/archive/aas/documents/AAS-13-1921-ocr.pdf) 521-524): CI Resp. ad c. 404, 26 nov. 1922 (AAs 15 [1923] 128); CD 20; ES I, 18 §2.
 
 1101 §1: [c. 1086](https://canonlaw.ninja/?v=1917&nums=1086)§1
 
