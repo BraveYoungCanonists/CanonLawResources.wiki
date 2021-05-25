@@ -6,6 +6,12 @@
 
 7: [c. 8](https://canonlaw.ninja/?v=1917&nums=8) §1
 
+10: [c. 11](https://canonlaw.ninja/?v=1917&nums=11)
+
+17: [c. 18](https://canonlaw.ninja/?v=1917&nums=18)
+
+18: [c. 19](https://canonlaw.ninja/?v=1917&nums=19)
+
 1101 §1: [c. 1086](https://canonlaw.ninja/?v=1917&nums=1086) §1
 
 1101 §2: c. 1086 §2; SRR Decisio coram Anné, 8 nov. 1963 (SRRD 55 [1963] 764); SRR Decisio coram Lefebvre, 19 feb. 1965 (SRRD 57 [1965] 176)
