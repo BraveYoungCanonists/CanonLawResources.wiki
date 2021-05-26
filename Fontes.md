@@ -28,6 +28,26 @@
 
 28: [c. 30](https://canonlaw.ninja/?v=1917&nums=30); ES I, 18 §1
 
+38: [c. 46](https://canonlaw.ninja/?v=1917&nums=46)
+
+39: [c. 39](https://canonlaw.ninja/?v=1917&nums=39); SCSO Resp., 14 ian. 1960
+
+40: [c. 53](https://canonlaw.ninja/?v=1917&nums=53); SCR Ind., 2 main 1955
+
+41: [c. 54](https://canonlaw.ninja/?v=1917&nums=54) §1
+
+42: [c. 55](https://canonlaw.ninja/?v=1917&nums=55)
+
+43: [c. 57](https://canonlaw.ninja/?v=1917&nums=57)
+
+44: [c. 58](https://canonlaw.ninja/?v=1917&nums=58)
+
+45: [c. 59](https://canonlaw.ninja/?v=1917&nums=59) §1
+
+46: [c. 61](https://canonlaw.ninja/?v=1917&nums=61)
+
+47: [c. 60](https://canonlaw.ninja/?v=1917&nums=60) §1
+
 1101 §1: [c. 1086](https://canonlaw.ninja/?v=1917&nums=1086) §1
 
 1101 §2: c. 1086 §2; SRR Decisio coram Anné, 8 nov. 1963 (SRRD 55 [1963] 764); SRR Decisio coram Lefebvre, 19 feb. 1965 (SRRD 57 [1965] 176)
