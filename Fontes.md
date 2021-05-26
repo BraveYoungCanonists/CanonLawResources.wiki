@@ -54,7 +54,15 @@
 
 54 §2: [c. 24](https://canonlaw.ninja/?v=1917&nums=24)
 
-58 §2: [c. 24](https://canonlaw.ninja/?v=1917&nums=24) 
+58 §2: [c. 24](https://canonlaw.ninja/?v=1917&nums=24)
+
+64: [c. 43](https://canonlaw.ninja/?v=1917&nums=43)
+
+65 §1: [c. 44](https://canonlaw.ninja/?v=1917&nums=44) §1
+
+65 §2: ES I, 14 §4
+
+65 §3: [c. 44](https://canonlaw.ninja/?v=1917&nums=44) §2; ES I, 14 §4
 
 1101 §1: [c. 1086](https://canonlaw.ninja/?v=1917&nums=1086) §1
 
