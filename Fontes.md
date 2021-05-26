@@ -48,6 +48,14 @@
 
 47: [c. 60](https://canonlaw.ninja/?v=1917&nums=60) §1
 
+52: [c. 17](https://canonlaw.ninja/?v=1917&nums=17) §3
+
+53: [c. 48](https://canonlaw.ninja/?v=1917&nums=48) §§1 et 2
+
+54 §2: [c. 24](https://canonlaw.ninja/?v=1917&nums=24)
+
+58 §2: [c. 24](https://canonlaw.ninja/?v=1917&nums=24) 
+
 1101 §1: [c. 1086](https://canonlaw.ninja/?v=1917&nums=1086) §1
 
 1101 §2: c. 1086 §2; SRR Decisio coram Anné, 8 nov. 1963 (SRRD 55 [1963] 764); SRR Decisio coram Lefebvre, 19 feb. 1965 (SRRD 57 [1965] 176)
