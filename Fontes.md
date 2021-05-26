@@ -8,6 +8,12 @@
 
 10: [c. 11](https://canonlaw.ninja/?v=1917&nums=11)
 
+14: [c. 15](https://canonlaw.ninja/?v=1917&nums=15); CA I, 13
+
+15 §1: [c. 16](https://canonlaw.ninja/?v=1917&nums=15) §I
+
+15 §2: [c. 16](https://canonlaw.ninja/?v=1917&nums=15) §2
+
 17: [c. 18](https://canonlaw.ninja/?v=1917&nums=18)
 
 18: [c. 19](https://canonlaw.ninja/?v=1917&nums=19)
@@ -15,6 +21,12 @@
 20: [c. 22](https://canonlaw.ninja/?v=1917&nums=22)
 
 21: [c. 23](https://canonlaw.ninja/?v=1917&nums=23)
+
+25: [c. 26](https://canonlaw.ninja/?v=1917&nums=26)
+
+27: [c. 29](https://canonlaw.ninja/?v=1917&nums=29)
+
+28: [c. 30](https://canonlaw.ninja/?v=1917&nums=30); ES I, 18 §1
 
 1101 §1: [c. 1086](https://canonlaw.ninja/?v=1917&nums=1086) §1
 
