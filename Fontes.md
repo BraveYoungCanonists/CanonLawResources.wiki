@@ -72,7 +72,7 @@
 
 67 §3: [c. 48](https://canonlaw.ninja/?v=1917&nums=48) §3
 
-68: [c. 51](https://canonlaw.ninja/?v=1917&nums=51); SCDS Normae, 7 main 1923, 105 (AAS 15
+68: [c. 51](https://canonlaw.ninja/?v=1917&nums=51); SCDS Normae, 7 main 1923, 105 ([AAS 15 [1923] (https://www.vatican.va/archive/aas/documents/AAS-15-1923-ocr.pdf) 413)
 
 1101 §1: [c. 1086](https://canonlaw.ninja/?v=1917&nums=1086) §1
 
