@@ -74,6 +74,24 @@
 
 68: [c. 51](https://canonlaw.ninja/?v=1917&nums=51); SCDS Normae, 7 main 1923, 105 ([AAS 15 [1923]](https://www.vatican.va/archive/aas/documents/AAS-15-1923-ocr.pdf) 413)
 
+69: [c. 52](https://canonlaw.ninja/?v=1917&nums=52)
+
+70: [c. 54](https://canonlaw.ninja/?v=1917&nums=54) §2
+
+71: [c. 69](https://canonlaw.ninja/?v=1917&nums=69)
+
+72: PM 1; SCE Facul., 1 ian. 1968, 13: SCGE Facul., 1 ian. 1971, 9
+
+73: [c. 60](https://canonlaw.ninja/?v=1917&nums=60) §2
+
+74: [c. 79](https://canonlaw.ninja/?v=1917&nums=79)
+
+75: [c. 62](https://canonlaw.ninja/?v=1917&nums=62)
+
+76 §2: [c. 63](https://canonlaw.ninja/?v=1917&nums=63) §2
+
+77: cc. [49](https://canonlaw.ninja/?v=1917&nums=49), [50](https://canonlaw.ninja/?v=1917&nums=50), [67](https://canonlaw.ninja/?v=1917&nums=67), [68](https://canonlaw.ninja/?v=1917&nums=68)
+
 1101 §1: [c. 1086](https://canonlaw.ninja/?v=1917&nums=1086) §1
 
 1101 §2: c. 1086 §2; SRR Decisio coram Anné, 8 nov. 1963 (SRRD 55 [1963] 764); SRR Decisio coram Lefebvre, 19 feb. 1965 (SRRD 57 [1965] 176)
