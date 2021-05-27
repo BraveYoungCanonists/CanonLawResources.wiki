@@ -72,6 +72,8 @@
 
 67 §3: [c. 48](https://canonlaw.ninja/?v=1917&nums=48) §3
 
+68: [c. 51](https://canonlaw.ninja/?v=1917&nums=51); SCDS Normae, 7 main 1923, 105 (AAS 15
+
 1101 §1: [c. 1086](https://canonlaw.ninja/?v=1917&nums=1086) §1
 
 1101 §2: c. 1086 §2; SRR Decisio coram Anné, 8 nov. 1963 (SRRD 55 [1963] 764); SRR Decisio coram Lefebvre, 19 feb. 1965 (SRRD 57 [1965] 176)
